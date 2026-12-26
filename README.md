@@ -1,6 +1,6 @@
-# MCP45HX51 I2C MicroPython Library
+# MCP45HV51 (MCP45HX51) I2C MicroPython Library
 
-MicroPython library for controlling the MCP45HX51 digital potentiometer via I2C interface.
+MicroPython library for controlling the Microchip MCP45HV51 (MCP45HX51) digital potentiometer via I2C interface.
 
 ## Overview
 
